@@ -1,5 +1,3 @@
-# AppApi Module
-
 **Connect your apps to ProcessWire!**
 
 This module helps you to create an api, to which an app or an external service can connect to.
