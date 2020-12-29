@@ -27,3 +27,44 @@ This module helps you to create an api, to which an app or an external service c
 AppApi can be installed like every other module in ProcessWire. Check the following guide for detailed information: [How-To Install or Uninstall Modules](http://modules.processwire.com/install-uninstall/)
 
 The prerequisites are **PHP>=7.2.0** and a **ProcessWire version >=3.93.0**. However, this is also checked during the installation of the module. No further dependencies.
+
+<a name="versioning"></a>
+
+## Versioning
+
+We use [SemVer](http://semver.org/) for versioning. For the versions available, see the [tags on this repository](https://github.com/Sebiworld/AppApi/tags).
+
+<a name="license"></a>
+
+## License
+
+This project is licensed under the Mozilla Public License Version 2.0 - see the [LICENSE.md](LICENSE.md) file for details.
+
+<a name="changelog"></a>
+
+## Changelog
+
+### Changes in 1.0.4 (2020-08-17)
+
+- Usage of `ProcessPageView::pageNotFound`-hook to allow other modules and functions to initialize before the api renders.
+- The path to `Routes.php` is now configurable via module's settings
+(Thanks to @thomasaull and @spoetnik)
+
+### Changes in 1.0.3 (2020-08-08)
+
+- Bugfix in Router.php (Thanks to @thomasaull)
+
+### Changes in 1.0.2 (2020-07-25)
+
+- Documentation improvements
+
+### Changes in 1.0.1 (2020-07-11)
+
+- Changed all auth-routes to the /auth (or /auth/access) endpoints.
+- Updated readme and examples
+
+### Changes in 1.0.0 (2019-08-19)
+
+- Rewritten most of the code
+- Setup application management ui
+- New authentication methods
