@@ -1,10 +1,15 @@
-**Connect your apps to ProcessWire!**
+**Connect your apps to ProcessWire CMS!**
 
 This module helps you to create an api, to which an app or an external service can connect to.
 
-**A special thanks goes to [Thomas Aull](https://github.com/thomasaull)** , whose module [RestApi](https://modules.processwire.com/modules/rest-api/) was the starting point to this project. This module is not meant to replace this module because it does a great job. But if you want to connect and manage multiple apps or need other authentication methods, this module might help you.
+**A special thanks goes to [Thomas Aull](https://github.com/thomasaull)** , whose module [RestApi](https://modules.processwire.com/modules/rest-api/) was the starting point to this project.
 
 **Credits:** go to [Benjamin Milde](https://github.com/LostKobrakai) for his code example on how to use FastRoute with ProcessWire and [Camilo Castro](https://gist.github.com/clsource) for this [Gist](https://gist.github.com/clsource/dc7be74afcbfc5fe752c)
+
+[![Current Version](https://img.shields.io/github/v/tag/Sebiworld/AppApi?label=Current%20Version)](https://img.shields.io/github/v/tag/Sebiworld/AppApi?label=Current%20Version) [![Current Version](https://img.shields.io/github/issues-raw/Sebiworld/AppApi)](https://img.shields.io/github/issues-raw/Sebiworld/AppApi)
+[![Current Version](https://img.shields.io/github/issues-closed-raw/Sebiworld/AppApi)](https://img.shields.io/github/issues-closed-raw/Sebiworld/AppApi)
+
+<a href="https://www.buymeacoffee.com/Sebi.dev" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="41" width="174"></a>
 
 | | |
 | ------------------: | -------------------------------------------------------------------------- |
@@ -35,6 +40,7 @@ The prerequisites are **PHP>=7.2.0** and a **ProcessWire version >=3.93.0**. How
 <a name="changelog"></a>
 
 ## Changelog
+
 
 ### Changes in 1.0.4 (2020-08-17)
 
