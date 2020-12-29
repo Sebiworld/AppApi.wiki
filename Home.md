@@ -41,6 +41,16 @@ The prerequisites are **PHP>=7.2.0** and a **ProcessWire version >=3.93.0**. How
 
 ## Changelog
 
+### Changes in 1.1.0 (2021-01-03)
+
+- Improved AppApi-dashboard
+- Allow multiple levels to routing config (by @twinklebob, thanks for PR 🤗)
+- Allow requests without an api-key: You can now mark an application as "default application". If you did so, every request without an apikey will be linked with that application.
+- You can now set a custom response-code in case of success. Simply include your response-code number on key "responseCode" in your result-array.
+- Optional access-logging: You can enable access-logging in the module's configuration. After that, every successful request will be logged with it's application-id, apikey-id and token-id.
+- Added hooks to all essential functions - that should enable you to customize the module's behavior even more. E.g. you could add custom logging on a hook, if you need that
+- Database-scheme does not need foreign-key constraints any more. That should fix @thomasaull 's issue with db-backups. After the update, you must remove the constraint manually because I did not find a way to remove the foreign key safely in all database-environments.
+- Multiple other bugfixes
 
 ### Changes in 1.0.4 (2020-08-17)
 
