@@ -28,17 +28,6 @@ AppApi can be installed like every other module in ProcessWire. Check the follow
 
 The prerequisites are **PHP>=7.2.0** and a **ProcessWire version >=3.93.0**. However, this is also checked during the installation of the module. No further dependencies.
 
-<a name="versioning"></a>
-
-## Versioning
-
-We use [SemVer](http://semver.org/) for versioning. For the versions available, see the [tags on this repository](https://github.com/Sebiworld/AppApi/tags).
-
-<a name="license"></a>
-
-## License
-
-This project is licensed under the Mozilla Public License Version 2.0 - see the [LICENSE.md](LICENSE.md) file for details.
 
 <a name="changelog"></a>
 
@@ -68,3 +57,15 @@ This project is licensed under the Mozilla Public License Version 2.0 - see the 
 - Rewritten most of the code
 - Setup application management ui
 - New authentication methods
+
+<a name="versioning"></a>
+
+## Versioning
+
+We use [SemVer](http://semver.org/) for versioning. For the versions available, see the [tags on this repository](https://github.com/Sebiworld/AppApi/tags).
+
+<a name="license"></a>
+
+## License
+
+This project is licensed under the Mozilla Public License Version 2.0 - see the [LICENSE.md](LICENSE.md) file for details.
