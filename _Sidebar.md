@@ -9,6 +9,7 @@
 	  - [3.1.1: Complex Data](https://github.com/Sebiworld/AppApi/wiki/3.1:-Output-Formatting#complex-data)
 	  - [3.1.2: Different HTTP-Statuscode](https://github.com/Sebiworld/AppApi/wiki/3.1:-Output-Formatting#http-status-code)
   - [3.2: Error Handling](https://github.com/Sebiworld/AppApi/wiki/3.2:-Error-Handling)
+	  - [3.1.1: Error-Hook](https://github.com/Sebiworld/AppApi/wiki/3.2:-Error-Handling#error-hook)
   - [3.3: Example: Listing Users](https://github.com/Sebiworld/AppApi/wiki/3.3:-Example:-Listing-Users)
   - [3.4: Example: Universal Twack Api](https://github.com/Sebiworld/AppApi/wiki/3.4:-Example:-Universal-Twack-Api)
     - [3.4.1: Routes](https://github.com/Sebiworld/AppApi/wiki/3.4:-Example:-Universal-Twack-Api#example2-routes)
