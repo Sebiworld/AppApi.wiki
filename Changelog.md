@@ -3,9 +3,8 @@
 <a name="v1-2-0"></a>
 ## Changes in 1.2.0 (2021-10-23)
 
-- Allow third-party modules to register custom routes
+- Allow third-party modules to register custom routes (see [4.0: AppApi Modules](https://github.com/Sebiworld/AppApi/wiki/4.0:-AppApi-Modules) for more infos)
 - A Change in the route-merging-order now allows you to overwrite the default routes (*, /auth and /auth/access) if you need that.
-- 
 - Fixed a bug when restricting a route to an array of applications (thank you @wskyjames for reporting it 🤗)
 
 <a name="v1-1-7"></a>
