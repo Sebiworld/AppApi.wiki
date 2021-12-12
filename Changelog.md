@@ -1,5 +1,13 @@
 # Changelog
 
+<a name="v1-2-1"></a>
+## Changes in 1.2.1 (2021-12-12)
+
+- Improved header-handling. 
+	- Now we take all values from `apache_request_headers()` and `$_SERVER` into account
+	- remove `REMOTE_` prefix (will be added by apache in some cases)
+- Manually decode Basic-Auth header if `PHP_AUTH_USER` or `PHP_AUTH_PW` not found
+
 <a name="v1-2-0"></a>
 ## Changes in 1.2.0 (2021-10-23)
 
