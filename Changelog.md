@@ -1,5 +1,10 @@
 # Changelog
 
+<a name="v1-2-2"></a>
+## Changes in 1.2.2 (2021-12-12)
+
+- Bugfix for PHP 8: Handling of NULL-dates (thank you @adrianbj for going down the rabbit hole with me 🤗)
+
 <a name="v1-2-1"></a>
 ## Changes in 1.2.1 (2021-12-12)
 
