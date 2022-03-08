@@ -1,5 +1,9 @@
 # Changelog
 
+<a name="v1-2-3"></a>
+## Changes in 1.2.3 (2022-03-08)
+
+- AppApi::getAjaxOf(): Added handling for FieldtypeOptions
 
 <a name="v1-2-2"></a>
 ## Changes in 1.2.2 (2021-12-12)
