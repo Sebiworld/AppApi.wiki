@@ -1,5 +1,11 @@
 # Changelog
 
+<a name="v1-2-4"></a>
+## Changes in 1.2.4 (2022-09-04)
+
+- Added [ProcessWire url hook](https://processwire.com/blog/posts/pw-3.0.173/) to handle api-requests instead of pageNotFound hook (thank you kongondo and @adrianbj 🤗)
+- Improved logging, write requested urls
+
 <a name="v1-2-3"></a>
 ## Changes in 1.2.3 (2022-03-08)
 
