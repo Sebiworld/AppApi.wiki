@@ -1,7 +1,7 @@
 # Changelog
 
 <a name="v1-2-5"></a>
-## Changes in 1.2.4 (2022-09-05)
+## Changes in 1.2.5 (2022-09-05)
 
 - Allow deactivating url hook via module config
 
