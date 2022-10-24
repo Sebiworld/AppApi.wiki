@@ -1,5 +1,10 @@
 # Changelog
 
+<a name="v1-2-6"></a>
+## Changes in 1.2.6 (2022-10-24)
+
+- Improve route merging + filter duplicates
+
 <a name="v1-2-5"></a>
 ## Changes in 1.2.5 (2022-09-05)
 
