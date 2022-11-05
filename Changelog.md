@@ -1,5 +1,10 @@
 # Changelog
 
+<a name="v1-2-7"></a>
+## Changes in 1.2.7 (2022-11-05)
+
+- Add optional login via email - activatable in the app-settings (big thanks to @laikmosh for the pull-request 🤗)
+
 <a name="v1-2-6"></a>
 ## Changes in 1.2.6 (2022-10-24)
 
