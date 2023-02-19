@@ -1,5 +1,11 @@
 # Changelog
 
+<a name="v1-2-8"></a>
+## Changes in 1.2.8 (2023-02-19)
+
+- Changed JSON type of the db-field logintype to LONGTEXT. Some MariaDB versions seem to have problems with JSON as type.
+- Some bugfixes for using email-password-authentication.
+
 <a name="v1-2-7"></a>
 ## Changes in 1.2.7 (2022-11-05)
 
