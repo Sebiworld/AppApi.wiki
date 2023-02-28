@@ -1,5 +1,10 @@
 # Changelog
 
+<a name="v1-2-9"></a>
+## Changes in 1.2.9 (2023-02-28)
+
+- Bugfix username/email authentication in combination
+
 <a name="v1-2-8"></a>
 ## Changes in 1.2.8 (2023-02-19)
 
