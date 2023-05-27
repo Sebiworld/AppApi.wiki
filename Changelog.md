@@ -1,5 +1,10 @@
 # Changelog
 
+<a name="v1-2-10"></a>
+## Changes in 1.2.10 (2023-05-27)
+
+- Update dependencies
+
 <a name="v1-2-9"></a>
 ## Changes in 1.2.9 (2023-02-28)
 
