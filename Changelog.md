@@ -1,5 +1,14 @@
 # Changelog
 
+<a name="v1-3.0"></a>
+## Changes in 1.3.0 (2023-06-18)
+
+- Big documentation update
+- New "See endpoints" page under Setup->AppApi
+- Overview of all registered endpoints and the location of their handler functions
+- Generation of OpenAPI 3.0.3 json
+- Added optional index 5 to the routes definition array that can hold documentation data
+
 <a name="v1-2-10"></a>
 ## Changes in 1.2.10 (2023-05-27)
 
