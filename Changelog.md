@@ -1,6 +1,11 @@
 # Changelog
 
-<a name="v1-3.0"></a>
+<a name="v1-3-1"></a>
+## Changes in 1.3.1 (2023-07-04)
+
+- Improved OpenApi JSON output (big thanks to @zoeck for your input 🤗)
+
+<a name="v1-3-0"></a>
 ## Changes in 1.3.0 (2023-06-18)
 
 - Big documentation update
