@@ -1,5 +1,11 @@
 # Changelog
 
+<a name="v1-3-2"></a>
+## Changes in 1.3.2 (2023-08-20)
+
+- Made Auth::currentUser hookable (thank you @nloyola for the pull request 🤗)
+- Added handling for WireArray and WireData Objects to AppApi::getAjaxOf()
+
 <a name="v1-3-1"></a>
 ## Changes in 1.3.1 (2023-07-04)
 
