@@ -1,5 +1,15 @@
 # Changelog
 
+<a name="v1-3-3"></a>
+## Changes in 1.3.3 (2024-08-03)
+
+- Bugfix to handle corrupt image data in getAjaxOf without throwing exceptions
+- Logging & Error throwing adjustments. Non-fatal errors are now logged but not thrown. Logging can be disabled via wire('config')->app_api_log_errors) param
+- Sanitizer bugfix (Thank you @jlahijani for the [ticket](https://github.com/Sebiworld/AppApi/issues/45) and solution 🤗)
+- Upgraded composer dependencies, firebase/php-jwt is now used in the most recent version 6.
+- Fixed typos & deprecated wrong spelled functions (Thank you @jlahijani for the [ticket](https://github.com/Sebiworld/AppApi/issues/44) 🤗)
+- Fixed the datetime input for apikey accessible until
+
 <a name="v1-3-2"></a>
 ## Changes in 1.3.2 (2023-08-20)
 
