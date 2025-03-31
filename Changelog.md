@@ -1,5 +1,20 @@
 # Changelog
 
+<a name="v1-3-6"></a>
+## Changes in 1.3.6 (2025-04-01)
+
+- Improved fallback logic where the authorization token can be sent as a GET-parameter
+
+<a name="v1-3-5"></a>
+## Changes in 1.3.5 (2025-03-30)
+
+- Add image caption handling to getAjaxOf()
+
+<a name="v1-3-4"></a>
+## Changes in 1.3.4 (2024-10-04)
+
+- Extended getAjaxOf() to handle PHP arrays and StdClass objects
+
 <a name="v1-3-3"></a>
 ## Changes in 1.3.3 (2024-08-03)
 
