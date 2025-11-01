@@ -9,5 +9,6 @@ AppApi has several configuration parameters in the module settings that you can 
 
 
 ***
+
 [**:arrow_right: Continue with 2.0: Defining Applications**](https://github.com/Sebiworld/AppApi/wiki/2.0:-Defining-Applications)
 [:arrow_left: Back to Changelog](https://github.com/Sebiworld/AppApi/wiki/Changelog)

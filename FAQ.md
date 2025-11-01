@@ -26,5 +26,6 @@ If you want to include an image from the api using the standard `<img src="">` t
 > Disclaimer: I recommend to use this solution only for this exceptional case. Generally headers are the better and more elegant solution.
 
 ***
-[**:arrow_right: Continue with Changelog**](https://github.com/Sebiworld/AppApi/wiki/Changelog)  
+
+[**:arrow_right: Continue with Changelog**](https://github.com/Sebiworld/AppApi/wiki/Changelog)
 [:arrow_left: Back to 1: Home, Installation & Quickstart](https://github.com/Sebiworld/AppApi/wiki)
