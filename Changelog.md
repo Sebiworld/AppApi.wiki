@@ -1,5 +1,3 @@
-# Changelog
-
 <a name="v1-4.0"></a>
 ## Changes in 1.4.0 (2025-11-01)
 

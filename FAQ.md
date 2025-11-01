@@ -1,4 +1,3 @@
-# FAQ
 Frequently Asked Questions
 
 <a name="processwire-subdirectory"></a>

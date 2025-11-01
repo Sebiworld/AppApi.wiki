@@ -1,4 +1,3 @@
-# Module Configuration
 AppApi has several configuration parameters in the module settings that you can use to customize the module to your requirements.
 
 - <a name="api-endpoint"></a>**API Endpoint:** Lets you choose under which url your api should be available (default „api“)
