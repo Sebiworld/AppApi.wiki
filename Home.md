@@ -73,4 +73,4 @@ This project is licensed under the Mozilla Public License Version 2.0 - see the 
 ***
 
 
-[**:arrow_right: Continue with 2: Defining Applications**](https://github.com/Sebiworld/AppApi/wiki/2.0:-Defining-Applications)
+[**:arrow_right: Continue with FAQ**](https://github.com/Sebiworld/AppApi/wiki/FAQ)
