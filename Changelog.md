@@ -198,4 +198,5 @@
 ***
 
 [**:arrow_right: Continue with Module Configuration**](https://github.com/Sebiworld/AppApi/wiki/Module-Configuration)
+
 [:arrow_left: Back to FAQ](https://github.com/Sebiworld/AppApi/wiki/FAQ)

@@ -28,4 +28,5 @@ If you want to include an image from the api using the standard `<img src="">` t
 ***
 
 [**:arrow_right: Continue with Changelog**](https://github.com/Sebiworld/AppApi/wiki/Changelog)
+
 [:arrow_left: Back to 1: Home, Installation & Quickstart](https://github.com/Sebiworld/AppApi/wiki)
