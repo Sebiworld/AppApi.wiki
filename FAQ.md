@@ -25,6 +25,10 @@ If you want to include an image from the api using the standard `<img src="">` t
 
 > Disclaimer: I recommend to use this solution only for this exceptional case. Generally headers are the better and more elegant solution.
 
+## I do not see my api contents, only HTML of my home page
+
+Please check if ProcessWires urlSegments feature is enabled for your homepage. It must be turned off so that the api url can correctly be sent to the AppApi module.
+
 ***
 
 [**:arrow_right: Continue with Changelog**](https://github.com/Sebiworld/AppApi/wiki/Changelog)
