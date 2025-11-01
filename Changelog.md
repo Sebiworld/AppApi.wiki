@@ -1,5 +1,13 @@
 # Changelog
 
+<a name="v1-4.0"></a>
+## Changes in 1.4.0 (2025-11-01)
+
+- Add compatibility for ProcessWire instances installed in a subdirectory (Thank you @saerus for mentioning this issue)
+- Add helper functions that can manipulate subdirectory links. -> Can be very handy for using ProcessWire as a headless CMS for your JavaScript applications (See [FAQ](https://github.com/Sebiworld/AppApi/wiki/FAQ#processwire-subdirectory) for more information)
+- Add config param to disable automatic adding access control headers (Thank you @gerritvanaaken for the [ticket](https://github.com/Sebiworld/AppApi/issues/46))
+- Fix an issue where adding trailing slashes automatically lead to problems with route parameters (Thank you @gingebaker for the [ticket](https://github.com/Sebiworld/AppApi/issues/21))
+
 <a name="v1-3-6"></a>
 ## Changes in 1.3.6 (2025-04-01)
 
@@ -190,4 +198,5 @@
 - New authentication methods
 
 ***
-[:arrow_left: Back to 1: Home, Installation & Quickstart](https://github.com/Sebiworld/AppApi/wiki)
+[**:arrow_right: Continue with Module Configuration**](https://github.com/Sebiworld/AppApi/wiki/Module-Configuration)
+[:arrow_left: Back to FAQ](https://github.com/Sebiworld/AppApi/wiki/FAQ)
