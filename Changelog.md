@@ -1,3 +1,8 @@
+<a name="v1-4.1"></a>
+## Changes in 1.4.1 (2025-11-04)
+
+- Bugfix for some server configurations where the apikey-header could not be read correctly
+
 <a name="v1-4.0"></a>
 ## Changes in 1.4.0 (2025-11-01)
 
