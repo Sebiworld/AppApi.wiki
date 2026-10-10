@@ -1,3 +1,14 @@
+<a name="v1-5-0"></a>
+## Changes in 1.5.0 (2026-10-11)
+
+No breaking changes.
+
+- **New setting "Allowed origins (CORS)":** Restrict the automatic `Access-Control-*` headers to a list of origins. A `*` in the host matches one or more characters except a dot. An empty list keeps the previous behavior (every origin is mirrored).
+- **New setting "Disable the "authorization" query parameter":** Optionally accept access tokens only in the `Authorization` header. By default, the query parameter still works as before.
+- API keys and token IDs are now generated with a cryptographically secure random number generator (`random_int`).
+- The login now looks up users by the sanitized username or email address (internationalized email addresses are still supported).
+- Updated `paragonie/sodium_compat` to 2.5.2 (advisory PKSA-32g2-byr9-drtw).
+
 <a name="v1-4.1"></a>
 ## Changes in 1.4.1 (2025-11-04)
 
