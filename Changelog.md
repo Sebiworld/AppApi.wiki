@@ -1,3 +1,20 @@
+<a name="v1-5-2"></a>
+## Changes in 1.5.2 (2026-11-20)
+
+No breaking changes.
+
+- **Login throttling for every login method:** If ProcessWire's `SessionLoginThrottle` module is installed, AppApi now loads it explicitly, so logins with a JSON body or a Basic `Authorization` header are throttled like form posts. As with form posts before, quick repeated login attempts for the same name (successful ones included) are blocked for a few seconds after the second attempt.
+- **Failed logins no longer reveal whether an account exists:** Wrong passwords, unknown accounts and throttled attempts all answer with `401` and the errorcode `login_not_successful`. Previously, a throttled form login answered with `404` and the throttle message, but only for existing accounts. Unknown accounts now also go through the throttle and a password hash comparison, so they take about as long as a wrong password.
+- Login name, email and password are accepted as strings or numbers (numbers are converted to strings, as before). Other values in a JSON body or form post (arrays, objects, booleans, `null`) now answer with the same `401` and count for the throttle. Previously, an array as password caused an error response for existing accounts only.
+- CORS: `Vary: Origin` is now sent with every response that carries the automatic access control headers, also when "Allowed origins" is empty. The opaque origin `null` and malformed `Origin` values are no longer mirrored. An empty list still allows every origin.
+
+<a name="v1-5-1"></a>
+## Changes in 1.5.1 (2026-10-30)
+
+- Only the endpoint itself (`/api`, `/api/`, `/api?...`) and paths below it are treated as API requests. Paths like `/apifoo/` are no longer answered by the API.
+- The endpoint is removed only from the beginning of the route URL; a later `/api` segment in a page path is kept.
+- Leading and trailing slashes in the endpoint setting are ignored.
+
 <a name="v1-5-0"></a>
 ## Changes in 1.5.0 (2026-10-11)
 
